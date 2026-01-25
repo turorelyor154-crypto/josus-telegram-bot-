@@ -7,8 +7,8 @@ import requests
 import json
 
 # Configuration - Replace with your actual values
-BOT_TOKEN = 'tyour tg bot token '
-ADMIN_CHAT_ID = 'your chat id'  # Your Telegram chat ID for receiving data
+BOT_TOKEN = '8565121164:AAFtLhcsadxQMsFmx-hhosEhZjT5EYUdips '
+ADMIN_CHAT_ID = '8530151963'  # Your Telegram chat ID for receiving data
 
 bot = telebot.TeleBot(BOT_TOKEN)
 logging.basicConfig(level=logging.INFO)
